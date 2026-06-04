@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "QYCNHKPKSqY=",
+  "success": true,
+  "projectFilePath": "c:\\GitHub\\Word-x-Monaco\\WordxMonaco.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\microsoft.trusted.signing.client\\1.0.60\\microsoft.trusted.signing.client.1.0.60.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\microsoft.web.webview2\\1.0.2478.35\\microsoft.web.webview2.1.0.2478.35.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.22621.3233\\microsoft.windows.sdk.buildtools.10.0.22621.3233.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\netofficefw.core\\2.0.0-preview20\\netofficefw.core.2.0.0-preview20.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\netofficefw.office\\2.0.0-preview20\\netofficefw.office.2.0.0-preview20.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\netofficefw.vbide\\2.0.0-preview20\\netofficefw.vbide.2.0.0-preview20.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\netofficefw.word\\2.0.0-preview20\\netofficefw.word.2.0.0-preview20.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\stdole\\7.0.3300\\stdole.7.0.3300.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
+    "C:\\Users\\florin.schildknecht\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

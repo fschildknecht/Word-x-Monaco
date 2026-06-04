@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Monaco</title>
+    <link rel="stylesheet" href="editor.css" />
+</head>
+<body>
+    <div id="toolbar">
+        <select id="language" title="Language"></select>
+        <select id="theme" title="Theme">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+        </select>
+        <span class="spacer"></span>
+        <button id="format" title="Format document">Format</button>
+        <button id="save" class="primary" title="Save into the document">Save</button>
+    </div>
+    <div id="editor"></div>
+
+    <script src="monaco/vs/loader.js"></script>
+    <script src="editor.js"></script>
+</body>
+</html>

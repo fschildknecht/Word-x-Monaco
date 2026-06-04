@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem c:\\\\GitHub\\\\Word-x-Monaco\\\\ | Where-Object { $_.Name -ne \".git\" -and $_.Name -ne \"template\" } | Select-Object Name, LastWriteTime)",
+      "PowerShell(dotnet --version; Write-Output \"---SDKS---\"; dotnet --list-sdks; Write-Output \"---MSBUILD---\"; \\(Get-Command msbuild -ErrorAction SilentlyContinue\\).Source)"
+    ]
+  }
+}

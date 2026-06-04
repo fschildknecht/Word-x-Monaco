@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace>WordxMonaco</RootNamespace>
+    <AssemblyName>WordxMonaco</AssemblyName>
+    <!-- COM add-in: build a class library that is registered for COM interop -->
+    <OutputType>Library</OutputType>
+    <EnableComHosting>false</EnableComHosting>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+
+  <!-- The template\ folder holds reference samples, not part of this build. -->
+  <ItemGroup>
+    <Compile Remove="template\**" />
+    <None Remove="template\**" />
+    <Content Remove="template\**" />
+    <EmbeddedResource Remove="template\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2478.35" />
+    <PackageReference Include="NetOfficeFw.Word" Version="2.0.0-preview20" />
+    <PackageReference Include="NetOfficeFw.Office" Version="2.0.0-preview20" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+  </ItemGroup>
+
+  <!-- Copy the web/ folder (Monaco UI) next to the assembly so WebView2 can map it -->
+  <ItemGroup>
+    <None Include="web\**\*.*" CopyToOutputDirectory="PreserveNewest">
+      <Link>web\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </None>
+  </ItemGroup>
+
+</Project>
